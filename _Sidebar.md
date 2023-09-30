@@ -1,5 +1,3 @@
-**Requirements**
-
 **Installation**
 
 **Configuration**
