@@ -30,6 +30,7 @@ Click on the title to get a full models list.
 - [Graffiti Pack](https://mcmodels.net/model/graffiti-decoration-volume-1/) by EliteCreatures
 - [Luxury Restaurant](https://mcmodels.net/model/luxury-restaurant-furniture-volume-1/) by EliteCreatures
 - [Modern Restaurant Furniture](https://mcmodels.net/model/modern-restaurant-furniture-volume-1/) by EliteCreatures
+- Office Animated Furniture [Vol.1](https://mcmodels.net/model/office-furniture-pack/) and [Vol. 2](https://mcmodels.net/model/office-animated-furniture-volume-2/) by EliteCreatures
 - [Restaurant Decoration](https://mcmodels.net/model/restaurant-decoration-pack-volume-1/) by EliteCreatures
 - [Sci-fi Bundle](https://mcmodels.net/model/sci-fi-bundle/) by EliteCreatures
 - [Vending Furniture Pack](https://mcmodels.net/model/vending-furniture-pack/) by EliteCreatures
