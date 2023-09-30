@@ -1,6 +1,29 @@
-# **Installation**
+**Requisites**
+* [Setup your Localhost](#)
+* [Setup your Ubuntu Server](#)
+* [Setup your Ubuntu Multi-server](#)
+
+
+***
+
+
+**Installation**
+* [Install the Web Application](#)
+* [Install the Minecraft Server](#)
+* [Install the Minecraft Multi-server](#)
+
+
+***
+
 
 **Configuration**
+* [Configure the Web Application](#)
+* [Configure the Minecraft Server](#)
+* [COnfigure the Minecraft Multi-server](#)
+
+
+***
+
 
 **Web Application**
 * Administration area
@@ -10,6 +33,10 @@
   * Employees
   * Roles
   * Types
+
+
+***
+
 
 **Minecraft Plugin**
 - Bank
