@@ -1,7 +1,7 @@
 Here we are, with a list of plugins used also by the biggest Roleplay Server Owners.\
 This guide will be updated in case of missing libraries or dependencies that i forgot to add. Please stay tuned!!! You can even help me by making a pull request if you want to solve something.
 
-## Core plugins, don't start a server without them:
+## Core plugins
 - [Vault](https://www.spigotmc.org/resources/vault.34315/): No longer supported but still working since 3 years of non-updates, to hook permissions, economy and APIs.
 - [LuckPerms](https://luckperms.net/): Protect a while your server using the best permissions plugin.
 - [EssentialX](https://www.spigotmc.org/resources/essentialsx.9089/): The modern Essentials suite for Spigot and Paper. Also include extensions to fast configure your server by importing EssentialsX Chat, EssentialX Anti-build, EssentialX Spawn and more. Check them by [clicking here](https://essentialsx.net/downloads.html). Anyway, better than EssentialX Chat is [ChatControl Red](https://builtbybit.com/resources/chatcontrol-red-format-filter-chat.18217/), to create private or ranged channels to chat with, integrated with LuckPerms.
