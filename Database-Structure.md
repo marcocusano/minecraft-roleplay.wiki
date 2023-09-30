@@ -1,4 +1,4 @@
-## Here you can find the whole Database structure to save your data from the [Minecraft Roleplay](#) app and from the [Roleplay Engine plugin](#)
+Here you can find the whole Database structure to save your data from the [Minecraft Roleplay](#) app and from the [Roleplay Engine plugin](#)
 
 # Tables and Structure
 
@@ -18,7 +18,7 @@
 | creation_date  | datetime   |            | CURRENT_TIMESTAMP |                                       | DEFAULT_GENERATED |
 | updated_date   | datetime   |            | null              |                                       |                   |
 | updated_by     | int        |            |                   | COMPANY_ID or PLAYER_ID               |                   |
-| status         | tinyint    | 1          | 0                 | -1 (Denied) 0 (Pending) 1 (Confirmed) |                   |
+| status         | tinyint    | 1          | 0                 | -1 0 1                                |                   |
 
 ### Structure
 
@@ -63,19 +63,25 @@
 | PHONE     | Using an App on your Phone |
 | _NULL_    | For an abstract usage      |
 
-* `card_id:`
+* `card_id:` ID from rolecraft_bank_cards
 
-* `description:`
+* `description:` Payment reason or description. Can be used to specify the products/services or bank transfer/check reason.
 
-* `amount:`
+* `amount:` Amount value payed/received.
 
-* `creation_date:`
+* `creation_date:` Date of the payment creation
 
-* `updated_date:`
+* `updated_date:` Last update to the transaction. Used during a Check / Bank Transfer confirmation
 
-* `updated_by:`
+* `updated_by:` Player `ID` from `roleplay_users` that made the last update to the transaction. Should be the Bank Employee User ID.
 
-* `status:`
+* `status:` Status of the current transaction.
+
+| **Value** | **Description**                                                        |
+|-----------|------------------------------------------------------------------------|
+| -1        | Payment denied                                                         |
+| 0         | Payment still in pending. Usually must be confirmed by a Bank Employee |
+| 1         | Payment confirmed                                                      |
 
 ## roleplay_companies
 
