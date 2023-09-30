@@ -1,6 +1,6 @@
 The battle of Roleplay server it's over!
-Stop saying that you're the owner of a specific model. "That Duck it's on that server, you're a fake copy!". Such a clown!\
-You've already seen that model because you can see that model on the best archive actually online.
+Stop saying that you're the owner of a specific model. "That Duck was on **that server**, you're a fake copy!". Such a clown!\
+You've already seen that model because you can see any model on the best archive actually online.
 
 # [MC Models](https://mcmodels.net/)
 
