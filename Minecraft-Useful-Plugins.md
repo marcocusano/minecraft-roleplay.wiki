@@ -1,4 +1,3 @@
-# Minecraft Useful Plugins
 Here we are, with a list of plugins used also by the biggest Roleplay Server Owners.\
 This guide will be updated in case of missing libraries or dependencies that i forgot to add. Please stay tuned!!! You can even help me by making a pull request if you want to solve something.
 
