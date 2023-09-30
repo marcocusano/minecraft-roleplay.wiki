@@ -12,7 +12,7 @@ This guide will be updated in case of missing libraries or dependencies that i f
 - [TAB](https://modrinth.com/plugin/tab-was-taken/versions): Customize your Tab and Scoreboard with LuckPerms permissions, creating custom Tabs and Scoreboard for Admins-only or VIP-only (for example).
 - [Citizens](https://www.spigotmc.org/resources/citizens.13811/): To create custom NPC over the world, executing actions, commands, sending messages, walking around or just looking at you like a scary mob!
 - _(optional)_ [DeluxeHub](https://www.spigotmc.org/resources/deluxehub-3-professional-hub-management.49425/): Optional if you're going to run a multi-server (please use [Velocity](https://papermc.io/software/velocity) from [PaperMC](https://papermc.io/)), with a lobby (for example). That's a perfect plugin to customize your lobby!
-- _(optiona)_ [BungeeCord Friends & Party System](https://www.spigotmc.org/resources/bungeecord-friends-party-system-with-a-custom-gui-1-8-x-1-20-x.108701/):
+- _(optional)_ [BungeeCord Friends & Party System](https://www.spigotmc.org/resources/bungeecord-friends-party-system-with-a-custom-gui-1-8-x-1-20-x.108701/):
 It must be installed on your Velocity plugins folder and not on your gamemode server. Allows you to create friendslist and a partymode.
 
 Of course, there are many plugins that you must install on your server to protect more, like an anticheat (for example) or more. But this is a good start!
