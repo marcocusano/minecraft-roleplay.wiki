@@ -63,5 +63,9 @@ Click on the title to get the full models list.
 - Economy Cars [Vol. 1](https://mcmodels.net/model/modern-way-of-life-economy-cars-vol-1/) - [Vol. 2](https://mcmodels.net/model/modern-way-of-life-economy-cars-vol-2/) - [Vol. 3](https://mcmodels.net/model/modern-way-of-life-economy-cars-vol-3/) - [Vol. 4](https://mcmodels.net/model/modern-way-of-life-economy-cars-vol-4/) by EliteCreatures
 - [Summer Vehicles](https://mcmodels.net/model/summer-vehicles-vehicles-pack-1/) by Hyrex Creations
 
+
+***
+
+
 # Create your Custom Models
 I don't have the right knowledge to let you start creating a Custom Model but you can start using [Blockbench](https://www.blockbench.net/) the main 3D Software to create models block per block, items, accessories, armors and weapons, npc, mobs, animals and pets. Whatever you want!
