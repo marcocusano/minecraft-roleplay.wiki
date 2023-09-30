@@ -17,9 +17,10 @@
 
 
 **Configuration**
+* [Configure the Database](#)
 * [Configure the Web Application](#)
 * [Configure the Minecraft Server](#)
-* [COnfigure the Minecraft Multi-server](#)
+* [Configure the Minecraft Multi-server](#)
 
 
 ***
