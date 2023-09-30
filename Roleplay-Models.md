@@ -57,7 +57,7 @@ Click on the title to get the full models list.
 - [Tennis Court Decoration](https://mcmodels.net/model/tennis-court-decoration-volume-1/) by EliteCreatures
 - [Traffic Decoration](https://mcmodels.net/model/traffic-decoration-volume-1/) by EliteCreatures
 - [Toy Playground](https://mcmodels.net/model/toy-playground-furniture-volume-1/) by EliteCreatures
-- [Urbani City Decoration](https://mcmodels.net/model/urban-city-decoration-volume-1/) by EliteCreatures
+- [Urban City Decoration](https://mcmodels.net/model/urban-city-decoration-volume-1/) by EliteCreatures
 
 ## Vehicles
 - [First Car](https://mcmodels.net/model/first-car-pack/) by MaxDesignShop
