@@ -3,7 +3,7 @@ Stop saying that you're the owner of a specific model. "That Duck was on **that 
 
 # [MC Models](https://mcmodels.net/)
 
-First of all you can find an infinite archive of WOW models on [MC Models](https://mcmodels.net). And then, for testing purpose only, you can even check them on Spigot Unlocked. Yes, don't say a shit please, you're one of the Biggest Server Owner, with 7.000,00€+ / per month and you're still using it.
+First of all you can find an infinite archive of WOW models on [MC Models](https://mcmodels.net). And then, for testing purpose only, you can even check them on [SpigotUnlocked](https://www.spigotunlocked.com/). Yes, don't say a shit please, you're one of the Biggest Server Owner, with 7.000,00€+ / per month and you're still using it.
 
 **Of course Boys and Girls, please, PLEASE!!! Just use SpigotUnlocked for TESTING PURPOSE ONLY. If you're going in production, buy ANY license of models and plugins!!!**
 
