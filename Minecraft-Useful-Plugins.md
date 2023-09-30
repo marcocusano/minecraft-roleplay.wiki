@@ -39,7 +39,7 @@ If you are going to use it, don't forget to install the dependencies:
 - [LoneLibs](https://www.spigotmc.org/resources/lonelibs.75974/)
 - [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
 
-A good alternative to ItemsAdder is [Oraxen](https://www.spigotmc.org/resources/%E2%98%84%EF%B8%8F-oraxen-add-items-blocks-armors-hats-food-furnitures-plants-and-gui-1-18-1-20-1.72448).\
+A good alternative to ItemsAdder is [Oraxen](https://www.spigotmc.org/resources/%E2%98%84%EF%B8%8F-oraxen-add-items-blocks-armors-hats-food-furnitures-plants-and-gui-1-18-1-20-1.72448).
 
 ## [Model Engine](https://www.spigotmc.org/resources/conxeptworks-model-engine%E2%80%94ultimate-custom-entity-model-manager-1-16-5-1-20.79477)
 Allows you to upload Blueprints (also called custom models) made with [Blockbench](https://www.blockbench.net/), a free software to create custom 3D models, entities and resource-packs. It's a payed plugin!
