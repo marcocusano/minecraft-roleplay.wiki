@@ -149,48 +149,56 @@ Each company of your Roleplay. You can create infinite activities
 
 
 ## roleplay_company_employees
+COMING SOON!
 
 
 ***
 
 
 ## roleplay_company_logs
+COMING SOON!
 
 
 ***
 
 
 ## roleplay_company_log_reviews
+COMING SOON!
 
 
 ***
 
 
 ## roleplay_company_roles
+COMING SOON!
 
 
 ***
 
 
 ## roleplay_company_role_permissions
+COMING SOON!
 
 
 ***
 
 
 ## roleplay_players
+COMING SOON!
 
 
 ***
 
 
 ## roleplay_player_documents
+COMING SOON!
 
 
 ***
 
 
 ## roleplay_player_sessions
+COMING SOON!
 
 
 ***
@@ -205,4 +213,5 @@ Including a prefix into your Database Structure its aa good start. The Default `
 ***
 
 
-# Manual SQL Imports
+# Manual SQL Import
+This SQL will be updated onDatabaseStructureChange ;-)
