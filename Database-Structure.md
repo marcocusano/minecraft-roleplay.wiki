@@ -118,7 +118,7 @@ Each company of your Roleplay. You can create infinite activities
 | balance         | double     |            | 0                 |                       |                           |
 
 
-### Keys description
+### Keys
 
 - `id`: Primary Key to identify a Company by the Web Application. The Minecraft Plugin will use the `luckperms` object instead.
 - `parent_id`: Used to define a Sub-Company. For example if you've a Governative Main Company, you should create an unique bank system managed by the Government. Also, you should apply the flag `is_gov` and/or `is_pd` in order to let it works properly.
