@@ -59,6 +59,9 @@ Also for rideable vehicles you can try:
 - [VehiclePlus](https://www.spigotmc.org/resources/vehiclesplus-1-12-1-20-1.70523)
 Don't worry, any server Owners will say ... "No! We made all customs"... but don't forget that they just copy and paste. ChatGPT Verified!
 
+## [Quality Armory](https://www.spigotmc.org/resources/quality-armory.47561/)
+Looking for a good pew pew plugin? Here we are with Quality Armory. Offers a good configuration to balance each gun. Take a look at the Uzicorn! It's so cute!!! The alternative is [WeaponMechanics](https://www.spigotmc.org/resources/weaponmechanics-guns-in-minecraft-1-12-2-1-20-1.99913/), with [Cosmetics Add-on](https://www.spigotmc.org/resources/weaponmechanicscosmetics-guns-in-minecraft-1-12-2-1-20-1.104539/)
+
 ## [TradeSystem](https://www.spigotmc.org/resources/trade-system-custom-layouts.58434)
 Allows your players trading items, armors and economy too!
 
