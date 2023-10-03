@@ -27,20 +27,38 @@
 
 
 **Web Application**
-* Administration area
-  * LuckPerms
-
-* Companies Management
-  * Employees
-  * Roles
-  * Types
+* [Control Panel](#)
+  * [Staff Management](#)
+  * [Companies Management](#)
+    * [Roles](#)
+    * [Types](#)
+* [Companies](#)
+  * [Dashboard](#)
+  * [Receipts](#)
+  * [Bank Operations](#)
+  * [Employees](#)
+* [Players](#)
+  * [Main Profile](#)
+  * [Documents](#)
+  * [Curriculum Vitae](#)
+  * [Home Banking](#)
+  * [Criminal Area](#)
 
 
 ***
 
 
 **Minecraft Plugin**
-- Bank
-- Companies
-- Players
-- LuckPerms
+* [Bank](#)
+* [Companies](#)
+* [Phone](#)
+  * [Games](#)
+  * [GPS](#)
+* [Players](#)
+
+
+***
+
+**LuckPerms**
+- [Web Application](#)
+- [Minecraft Plugin](#)
