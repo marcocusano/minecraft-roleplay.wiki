@@ -1,7 +1,6 @@
 **Requisites**
 * [Setup your Localhost](#)
 * [Setup your Ubuntu Server](#)
-* [Setup your Ubuntu Multi-server](#)
 
 
 ***
