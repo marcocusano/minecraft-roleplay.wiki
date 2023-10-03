@@ -1,8 +1,8 @@
 Hello there and Welcome to the Installation of Minecraft Roleplay, for Web Application and/or Minecraft Server.
 
 # Step 1: Server Installation
-- Localhost for Windows: [Click here](https://github.com/marcocusano/minecraft-roleplay/wiki/Localhost-Installation) to get all required 3rd-party programs.
-- Ubuntu: [Click here](https://github.com/marcocusano/minecraft-roleplay/wiki/Ubuntu-Installation) to run commands.
+- Localhost method (for Windows): [Click here](https://github.com/marcocusano/minecraft-roleplay/wiki/Localhost-Installation) to get all required 3rd-party programs.
+- Ubuntu method (for single and multi-server host): [Click here](https://github.com/marcocusano/minecraft-roleplay/wiki/Ubuntu-Installation) to run commands.
 
 # Step 2: Install the Minecraft Server
 COMING SOON!
