@@ -51,10 +51,15 @@
 **Minecraft Plugin**
 * [Bank](#)
 * [Companies](#)
+  * [Employees](#)
+* [Documents](#)
+  * [Drive Licenses](#)
+  * [Identity](#)
+  * [L.T.Z.](#)
 * [Phone](#)
   * [Games](#)
   * [GPS](#)
-* [Players](#)
+  * [School](#)
 
 
 ***
