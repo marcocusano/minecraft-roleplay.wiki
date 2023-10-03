@@ -7,9 +7,8 @@
 
 
 **Installation**
-* [Install the Web Application](#)
 * [Install the Minecraft Server](#)
-* [Install the Minecraft Multi-server](#)
+* [Install the Web Application](#)
 
 
 ***
