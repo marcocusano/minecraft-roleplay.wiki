@@ -9,7 +9,7 @@ First of all you can find an infinite archive of WOW models on [MC Models](https
 
 Two of my favorites creators are [LittleRoom](https://mcmodels.net/vendors/littleroom/) and [EliteCreatures](https://mcmodels.net/vendors/elitecreatures/). They are just awesome and you can find literally everything, starting from an RPG adventure or a Roleplay in our case.
 
-Don't forget, by the way, that [ItemsAdder](https://www.spigotmc.org/resources/%E2%9C%A8itemsadder%E2%AD%90emotes-mobs-items-armors-hud-gui-emojis-blocks-wings-hats-liquids.73355/) has a great support for custom decorations and items. In many cases, MC Models offers a great compatibility of their packages with a pre-configured ItemsAdder compatibility, using a simple drag-and-drop method.
+Don't forget, by the way, that [ItemsAdder](https://www.spigotmc.org/resources/%E2%9C%A8itemsadder%E2%AD%90emotes-mobs-items-armors-hud-gui-emojis-blocks-wings-hats-liquids.73355/) has a great support for custom decorations and items. In many cases, MC Models offers a great compatibility of their packages with a pre-configured ItemsAdder drag-and-drop directory.
 
 ## [Accessories and Cosmetics](https://mcmodels.net/model-category/items/cosmetics/)
 Click on the title to get a full models list.
