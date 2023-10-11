@@ -74,4 +74,4 @@ Allows your players to join the server using an old version of Minecraft. Also y
 ## Useful Minecraft Links
 - [SpigotMC](https://www.spigotmc.org): The biggest Minecraft plugin web platform to find everything you're looking for your server!
 - [MC Models](https://www.mcmodels.net): The biggest platform to get custom models, entities, items, mobs, armors and more. [Click here for a list of roleplay models](https://github.com/marcocusano/minecraft-roleplay/wiki/Roleplay-Models).
-- [SpigotUnlocked](https://www.spigotunlocked.com): Please be careful by using the following link, just for testing purposes and not in production! **I'm That's not a way to bypass licenses or save money. You must follow the rules paying each plugin/license that you're going to use!**
+- [SpigotUnlocked](https://www.spigotunlocked.com): Please be careful by using the following link, just for testing purposes and not in production! **That's not a way to bypass licenses or save money. You must follow the rules paying each plugin/license that you're going to use!**
