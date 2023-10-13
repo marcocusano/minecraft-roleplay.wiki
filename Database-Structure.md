@@ -98,7 +98,7 @@ This table contains each Bank Operation executed by a Player or a Company.
 
 
 ## roleplay_companies
-Each company of your Roleplay. You can create infinite activities
+Each company of your Roleplay. You can create infinite companies.
 
 ### Structure
 | **Key**         | **TypeOf** | **Length** | **Default Value** | **Accepted Values**   | **Extra**                 |
