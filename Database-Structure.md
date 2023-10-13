@@ -3,7 +3,6 @@ The following tables defines the Database Structure to store your data from the 
 - `Length` not specified means that will be managed automatically by MySQL/MariaDB.
 - Empty `Default Value` means that you must populate that key, while running a query. Null `Default Value` means that is a nor optional key.
 - Empty `Accepted Values` means that you can add any TypeOf value.
-- `AUTO_INCREMENT` means that the key is a `PRIMARY_KEY`.
 
 
 ***
@@ -32,7 +31,7 @@ This table contains each Bank Operation executed by a Player or a Company.
 
 ### Keys
 
-* `id`: Generate an unique TRN of the bank operation. The TRN is generated using the following format: `YYYYMMDD+<PLAYER_ID>+<Random 10-99>`
+* `id`: Generate an unique TRN of the bank operation. The TRN is generated using the following format: `YYYYMMDD`+`<PLAYER_ID>`+`<Random 10-99>`
 
 * `type`: Category for your bank operation:
 
@@ -234,8 +233,8 @@ COMING SOON!
 
 # FAQ
 **Why every table is using the `roleplay_<tableName>` prefix?**
-> You must use your own prefix while hosting web projects to prevent SQL Injections and other kind of attacks to your server.\
-Including a prefix into your Database Structure its aa good start. The Default `roleplay` prefix can be configured from the `/app/.ENV` for the Web Application main folder and from the `/plugins/Roleplay Engine/config.yml` for the Roleplay Engine Minecraft Plugin.
+> You must use your own prefix while hosting web projects to prevent SQL attacks to your server.\
+Including a prefix into your Database Structure its a good start. The Default `roleplay` prefix can be configured from the `/app/.ENV` for the Web Application main folder and from the `/plugins/Roleplay Engine/config.yml` for the Roleplay Engine Minecraft Plugin.
 
 
 ***
