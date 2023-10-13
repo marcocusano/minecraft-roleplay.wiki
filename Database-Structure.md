@@ -1,6 +1,5 @@
 # Tables and Structure
 The following tables defines the Database Structure to store your data from the [Roleplay Management System](#) (Web Application) and from the [Roleplay Engine](#) (Minecraft Plugin).
-- `Length` not specified means that will be managed automatically by MySQL/MariaDB.
 - Empty `Default Value` means that you must populate that key, while running a query. Null `Default Value` means that is a nor optional key.
 - Empty `Accepted Values` means that you can add any TypeOf value.
 
